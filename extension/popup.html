@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Feed Ad Check</title>
+<link rel="stylesheet" href="popup.css">
+<main>
+  <h1>Feed Ad Check</h1>
+  <p>Sponsored posts on Facebook and Instagram are checked as you scroll. Open a post’s ad check to see the evidence.</p>
+  <form>
+    <label for="copy">Check an ad manually</label>
+    <textarea id="copy" rows="4" required placeholder="Paste ad text or a link"></textarea>
+    <button>Check ad</button>
+  </form>
+  <section id="result" aria-live="polite"></section>
+  <footer>Checks run on this device. Pasted text clears when you close this panel.</footer>
+</main>
+<script src="warnings.js"></script>
+<script src="checker.js"></script>
+<script src="popup.js"></script>
+</html>

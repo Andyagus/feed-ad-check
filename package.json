@@ -1,0 +1,13 @@
+{
+  "name": "feed-ad-check",
+  "version": "1.0.0",
+  "description": "Local scam checks for sponsored social posts",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

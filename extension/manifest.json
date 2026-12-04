@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Feed Ad Check",
+  "version": "1.0.0",
+  "description": "Check sponsored Facebook and Instagram posts for known warning domains and common scam tactics as you scroll.",
+  "action": { "default_popup": "popup.html", "default_title": "Feed Ad Check" },
+  "content_scripts": [{
+    "matches": ["https://facebook.com/*", "https://www.facebook.com/*", "https://instagram.com/*", "https://www.instagram.com/*"],
+    "js": ["warnings.js", "checker.js", "feed.js"]
+  }]
+}
